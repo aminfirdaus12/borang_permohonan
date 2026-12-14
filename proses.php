@@ -91,7 +91,7 @@ try {
         'application_data',
         json_encode($data, JSON_UNESCAPED_UNICODE),
         [
-            'expires' => time() + (30 * 24 * 60 * 60),
+            'expires' => time() + (3 * 24 * 60 * 60),
             'path' => '/',
             'httponly' => true,
             'samesite' => 'Lax'
